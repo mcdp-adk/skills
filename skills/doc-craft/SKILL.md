@@ -1,6 +1,6 @@
 ---
 name: doc-craft
-description: Shapes the content, structure, and phrasing of durable human- and agent-facing documents. Use when authoring, reshaping, or reviewing documents meant to be kept or published.
+description: Shapes the content, structure, and phrasing of durable human- or agent-facing prose, specs, issue or PR descriptions, and instruction files. Use when authoring, reshaping, or reviewing substantive text meant to be kept or published, even when naming, typography, or agent-mechanics skills also apply.
 ---
 
 # Document Craft
