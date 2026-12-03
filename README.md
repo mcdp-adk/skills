@@ -26,6 +26,7 @@ Active skills live in `skills/`; archived skills are retained in `deprecated/` w
 | --- | --- |
 | [`chinese-typography`](skills/chinese-typography/SKILL.md) | Standardizes spacing and punctuation when writing or editing Chinese and mixed Chinese-English text. |
 | [`design-md`](skills/design-md/SKILL.md) | Applies a project's DESIGN.md to UI work, and creates, updates, and validates it in Google's open DESIGN.md format. |
+| [`doc-craft`](skills/doc-craft/SKILL.md) | Shapes the content, structure, and phrasing of durable human- and agent-facing documents. |
 | [`everything-cli`](skills/everything-cli/SKILL.md) | Finds files, directories, and projects on Windows when their location is unknown. |
 | [`migrate-practices`](skills/migrate-practices/SKILL.md) | Rebuilds the working practices of reference repositories in a target repository. |
 | [`repo-style-guide`](skills/repo-style-guide/SKILL.md) | Applies project templates, conventions, and fallback formats for branches, commits, pull requests, and issues. |
