@@ -12,9 +12,9 @@ Carry an agreed direction from discussion to a single, sign-off-ready candidate 
 
 ### 1. Stage in isolation
 
-Prepare the change where it has no live effect until the user approves, so inspecting or discarding the candidate leaves live targets untouched. A review surface native to the target that leaves the live target untouched until approved counts as isolated staging.
+Prior agreement covers only the premises actually examined; if drafting overturns a premise or raises an unaligned decision, pause and re-align from primary sources first.
 
-Reshape the touched structure so the change fits as if it were always meant to be there, rather than layering a patch over existing structure.
+Prepare the change where it has no live effect until the user approves, so inspecting or discarding the candidate leaves live targets untouched. A native review surface that keeps live targets untouched until approved counts as isolated staging. Reshape the touched structure so the change fits as if it were always meant to be there.
 
 ### 2. Verify
 
@@ -22,7 +22,7 @@ Run the checks and validations that apply to the touched work and resolve every 
 
 ### 3. Review as a gate
 
-Have a reviewer without this conversation's history check the staged candidate against the user's intent, binding rules, and contract, giving it everything needed to judge the candidate without relying on this conversation.
+Give a reviewer without this conversation's history the staged candidate alongside its primary inputs—the user's raw intent, authoritative sources, binding rules, and contract—to check both premise and execution directly.
 
 Treat the review as an advisory sanity gate that catches blind spots, not as an authority to loop until zero findings:
 
