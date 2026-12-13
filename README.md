@@ -29,6 +29,7 @@ Active skills live in `skills/`; archived skills are retained in `deprecated/` w
 | [`doc-craft`](skills/doc-craft/SKILL.md) | Shapes the content, structure, and phrasing of durable human- and agent-facing documents. |
 | [`everything-cli`](skills/everything-cli/SKILL.md) | Finds files, directories, and projects on Windows when their location is unknown. |
 | [`migrate-practices`](skills/migrate-practices/SKILL.md) | Rebuilds the working practices of reference repositories in a target repository. |
+| [`pr-handoff`](skills/pr-handoff/SKILL.md) | Manages pull request thread state, live-head verification, and owner handoff after review feedback is evaluated. |
 | [`repo-style-guide`](skills/repo-style-guide/SKILL.md) | Applies project templates, conventions, and fallback formats for branches, commits, pull requests, and issues. |
 | [`signal-over-authority`](skills/signal-over-authority/SKILL.md) | Evaluates feedback, critique, and prescriptive requests as unverified signals to determine the right response from primary sources. |
 | [`take-it`](skills/take-it/SKILL.md) | Prepares, verifies, and reviews a change in isolation before presenting the finished candidate for final sign-off. |
