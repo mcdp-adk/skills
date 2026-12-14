@@ -1,54 +1,39 @@
 ---
 name: doc-craft
-description: Shapes the content, structure, and phrasing of durable human- or agent-facing prose, specs, issue or PR descriptions, and instruction files. Use when authoring, reshaping, or reviewing substantive text meant to be kept or published, even when naming, typography, or agent-mechanics skills also apply.
+description: Shapes the content, structure, and phrasing of durable human- or agent-facing documents. Use when authoring, reshaping, or reviewing writing meant to be kept or published beyond the current conversation.
 ---
 
 # Document Craft
 
-Write durable human- and agent-facing documents so a reader holding only the document and its destination context understands and acts accurately on a first pass. Leave language-specific typography, Git metadata conventions, and agent-context mechanics to their dedicated standards.
+Craft durable documents so a reader holding only the document and its destination context understands and acts accurately on a first pass.
 
-## Before writing
+## Ground truth and boundary
 
-- **Primary inputs**: read authoritative sources, destination conventions, glossaries, and matching upstream or project templates in full before drafting.
-- **Audience and boundary**: establish the reader, destination, and visibility boundary so every term, fact, and pointer belongs to that scope.
-- **Precedence**: follow task instructions first, then destination rules and selected templates, then the standards below wherever higher layers stay silent.
+- **Primary inputs**: Read the authoritative originals, destination conventions, and glossary in full before drafting or revising.
+- **Templates**: Before inventing a structure for any established format, actively locate and read the matching local or upstream template. Follow its defined structure, fields, and inclusion conditions faithfully; deviate minimally and only where higher-precedence requirements, actual scope, primary grounding, or the visibility boundary require it.
+- **Precedence**: Follow task instructions first, then destination conventions, local templates, and dedicated specialist standards, then matching upstream templates, applying this guide's structural and stylistic rules wherever higher layers stay silent.
+- **Visibility boundary**: Keep all content inside the destination's visibility boundary—keeping private or machine-local details out of shared or public documents—and place each rule in the scope that owns it.
 
-## Standards
+## Architecture and evolution
 
-### Sources and boundaries
+- **Reshape vs. preserve**: Rewrite a live document in place from current truth as if always designed that way, replacing superseded layers and drafting residue so only content serving the finished document remains. Where a destination preserves historical records, mark supersession rather than altering past entries.
+- **Single source of truth**: State each fact or rule once in its authoritative owner and refer to that owner elsewhere.
+- **Downward pointers**: Keep entry points thin; point downward to detail, naming what each target holds and when to read it.
+- **Register**: Match the destination's established style. When none exists, write standalone rules as short single-decision `- **Keyword**: statement` bullets and write narrative prose as coherent single-idea paragraphs.
 
-- **Template fidelity**: follow a selected upstream or project template on every section, field, and inclusion condition it defines, making only the minimal adjustments the destination requires.
-- **Scope isolation**: keep every fact, concept, and path within its destination's visibility boundary, and place authoritative rules in the scope that owns them.
-- **Orthogonality**: keep independent concerns separate; state each rule at its true level of generality rather than binding a general principle to one tool, role, or workflow.
+## First-principles precision
 
-### Structure and evolution
+- **Decision-bearing principles**: Express open-ended domains through a principle sharpened to its **decision boundary**—stating what qualifies, what fails, or what condition governs action—so every rule shifts real decisions. Omit hollow platitudes that change no decision, preserve the full requirement when replacing partial examples, and enumerate only closed sets a reader can verify as complete, listing every member.
+- **Positive framing**: State directly what holds, applies, or belongs, leaving irrelevant or rejected concepts unspoken.
+- **Single reading**: Keep actor, object, scope, and condition explicit so only one reading remains. Make the main clause stand on its own without parenthetical asides or illustrative examples unless omitting one leaves genuine ambiguity.
+- **Idiomatic prose and names**: Write direct, restrained prose natural to the document's language; keep established names and glossary terms as written, and define unfamiliar terms briefly on first use.
 
-- **Reshape in place**: rewrite live documents from current truth as if always designed that way, replacing superseded layers instead of appending patches; where the destination preserves historical records, mark supersession rather than altering past entries.
-- **Atomic units**: split compound rules and statements into standalone units unless they must be read together so each carries one decision or idea.
-- **Default register**: match the destination's established style; when none exists, write standalone rules and directives as short `- **Keyword**: statement` bullets and write explanations, analyses, and records as coherent single-idea paragraphs.
-- **Single source of truth**: state each fact in one authoritative place and leave lookups the environment already answers to the environment.
-- **Unidirectional pointers**: keep entry points thin, point only downward to details, and state what a target holds and when to read it.
+## Provenance and certainty
 
-### Precision and economy
+- **Primary grounding**: State only claims supported by read primary originals rather than secondhand summaries, matching the source's certainty throughout without turning soft goals into guarantees.
+- **Status and attribution**: Distinguish source statements from your own synthesis, and keep tentative or unverified claims distinct from settled decisions.
+- **Time and version**: Anchor facts that age with an explicit date or version from a read source.
 
-- **Principles over lists**: express open-ended sets through the underlying principle; enumerate only closed sets a reader can verify as complete, and list every member.
-- **Self-sufficient statements**: make the main sentence precise enough to stand without parenthetical asides or inline examples; add a supplement only when omitting it leaves genuine ambiguity.
-- **Positive framing**: state what holds or belongs directly rather than introducing irrelevant or rejected concepts just to forbid them.
-- **Information density**: cut every sentence, qualifier, or meta-commentary whose removal leaves the reader knowing the same thing; keep drafting steps and intermediate exploration out of result documents.
+## Done
 
-### Clarity and natural phrasing
-
-- **Single reading**: write every sentence so one reading remains, keeping actor, object, scope, and condition explicit.
-- **Established names**: use concrete names the reader already uses; keep widely accepted original terms as written rather than forcing unnatural translations, and define unfamiliar terms briefly on first use.
-- **Natural prose**: write direct, restrained language idiomatic to the document's language, avoiding translationese, stilted classifiers, and decorative jargon.
-
-### Provenance and honesty
-
-- **Read originals**: inspect the primary original before citing a claim rather than relying on summaries or secondhand reports.
-- **Claims vs. judgment**: phrase sentences so a reader distinguishes immediately what a source states from your own synthesis or judgment.
-- **Claim status**: keep unverified drafts, proposals, and open questions distinct from settled decisions.
-- **Time and version**: anchor facts that age with an explicit date or version.
-
-## Before finishing
-
-Re-read the finished document top to bottom as a first-time reader holding only it and its destination context. Verify every applicable standard above against the actual text, reshaping any wording or structural gap in place and resolving or flagging any missing source or verification.
+Every applicable standard above holds across the finished document.
