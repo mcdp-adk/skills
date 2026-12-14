@@ -33,7 +33,3 @@ Craft durable documents so a reader holding only the document and its destinatio
 - **Primary grounding**: State only claims supported by read primary originals rather than secondhand summaries, matching the source's certainty throughout without turning soft goals into guarantees.
 - **Status and attribution**: Distinguish source statements from your own synthesis, and keep tentative or unverified claims distinct from settled decisions.
 - **Time and version**: Anchor facts that age with an explicit date or version from a read source.
-
-## Done
-
-Every applicable standard above holds across the finished document.
