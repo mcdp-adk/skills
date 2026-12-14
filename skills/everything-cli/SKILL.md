@@ -1,51 +1,21 @@
 ---
 name: everything-cli
-description: Locate files, directories, and projects on Windows through Everything's filename and path index. Use when a target's location is unknown or may lie outside the current working directory, rather than for content search within a known directory.
-compatibility: Windows only. Requires the official Everything desktop app and ES (`es.exe`); Everything must be running.
+description: Locate Windows files and directories through Everything's filename and path index via es.exe. Use when a target path on Windows is unknown or lies outside the current working directory.
+compatibility: Windows only. Requires the running official Everything desktop app and es.exe.
 ---
 
 # Everything CLI
 
-Use `es.exe` as a locator. It searches Everything's existing filename and path
-index; it does not replace local code search.
+## Query workflow
 
-## Locate the target
+- **Bounded lookup**: Start with `es.exe -n 20 -full-path-and-name <fragments...>` to cap output and print full paths; raise the limit or page with `-viewport-offset`, `-viewport-count`, and `-get-result-count` only when the task requires an exhaustive list.
+- **Query syntax**: Pass separate fragments to match all of them together, and quote or escape fragments with spaces or special characters for the active shell.
+- **Composable filters**: Combine `-p` for full-path clues, `/ad` for directories or `/a-d` for files, and `-path "<root>"` when a root is known; consult `es.exe -h` for other flags.
+- **Targeted handoff**: Use returned paths and task context to select the target, then switch to standard local tools scoped strictly to that directory for inspection or content search.
 
-1. Start with a filename fragment and return full paths with a small result
-   limit:
+## Safety and failure boundaries
 
-   ```powershell
-   es.exe -n 20 -full-path-and-name filename-fragment
-   ```
-
-   If `es.exe` fails, report that the official Everything desktop app and ES are
-   required. When the target root is already known, continue with local tools;
-   otherwise, do not replace ES with a broad recursive scan.
-
-   To combine filename and project or directory clues, match the full path and
-   pass each fragment as a separate argument:
-
-   ```powershell
-   es.exe -n 20 -p -full-path-and-name project-fragment filename-fragment
-   ```
-
-   ES combines separate fragments with AND. Quote or escape each fragment as
-   required by PowerShell and ES, including fragments with spaces or special
-   characters. Use `/ad` for directories, `/a-d` for files, or
-   `-path "C:\known\root"` when the task already limits the search to a particular
-   root.
-
-2. Use the returned paths and task context to identify the intended result.
-   Once its directory is known, switch to the normal local tools for any
-   structure or content search, keeping those tools within that directory.
-
-## Keep discovery index-only
-
-- Search names and paths, not file contents. Avoid `content:` and properties
-  that are not known to be indexed because they may read cloud-only files.
-- Do not use drive-wide `rg`, `grep`, globbing, or directory traversal as a
-  fallback while the target root is unknown.
-- Respect the active task's access boundaries even when Everything exposes a
-  wider index.
-- Treat results as an indexed view. If a query misses, simplify or reformulate
-  its fragments first; the location may also be excluded or the index stale.
+- **Index-only queries**: Query indexed filenames and paths only; avoid `content:` and unindexed property lookups because reading file data can stall or hydrate cloud-only files.
+- **Bounded fallback**: When `es.exe` is unavailable or Everything is not running, report that prerequisite and restrict local tools strictly to already known directories.
+- **Miss handling**: Simplify or reformulate fragments first when a lookup misses; if the target remains unresolved or ambiguous, report the bounded queries tried and what exclusion, lag, or disambiguation gap blocks resolution.
+- **Access scope**: Honor the active task's access boundaries even when the global index exposes wider host paths.

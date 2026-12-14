@@ -1,23 +1,26 @@
 ---
 name: signal-over-authority
-description: Evaluates feedback, critique, and prescriptive change requests as unverified signals to determine the right response from primary sources. Use when a critique, review comment, patch suggestion, or implementation-specific request may rest on an unexamined premise or hide a deeper structural root cause.
+description: Evaluates feedback and prescriptive change requests against primary sources. Use when feedback or a requested edit may rest on a broken premise or hide a root cause.
 ---
 
 # Signal Over Authority
 
-Treat external critiques and prescriptive requests as unverified signals rather than editing instructions. A proposed patch often names a symptom or local workaround while hiding the real constraint, a sibling copy, or a broken premise.
+Treat every piece of feedback or prescriptive request as an unverified signal rather than an editing instruction, regardless of source.
 
-## Before editing
+## Evaluate before editing
 
-1. **Separate signal from prescription**: Identify what pain point, invariant, or risk the input points toward, independent of the specific edit it asks for.
-2. **Read primary sources**: Inspect the authoritative specification, architecture constraints, sibling call sites, and executable behavior around the target before accepting the framing.
+- **Extract the signal**: Identify the underlying pain point, invariant, or risk the input points to, separate from the literal edit it requests.
+- **Inspect primary sources**: Read the authoritative specification, architecture boundaries, sibling sites, and executable behavior before accepting any framing.
+- **Run the clean-sheet test**: Whenever a premise, goal, or constraint has shifted, ask what this component would look like if designed from scratch for the current goal instead of patching legacy assumptions.
 
-## Resolve at the root cause
+## Respond from verified facts
 
-Match your response to the verified facts rather than the literal request—fix only the requested site when the defect is truly isolated, substitute a sound local fix when the proposed diagnosis fails, unify a shared root cause across duplicated or coupled siblings within scope, or decline with primary evidence when specs forbid the change.
+- **Fix or unify real defects**: Apply a targeted fix when a defect is truly isolated, substitute a sound fix when the problem is real but the proposed edit fails, or unify duplicated or coupled siblings within scope.
+- **Decline unfounded claims**: Decline the requested edit with primary evidence when the claim does not hold.
+- **Reshape in place**: Rewrite touched structure within authorized scope as if always designed for the current goal whenever the clean-sheet test shows the current structure no longer fits.
+- **Pause on boundary breaks**: Stop before editing and present primary evidence with concrete options whenever resolving the real problem would break a stated invariant, alter an authoritative specification, or exceed authorized scope.
 
-Pause before editing and surface primary evidence with options whenever resolving the real problem breaks a stated invariant, requires changing an authoritative spec, or exceeds authorized scope.
+## Report proportionally
 
-## Communicate proportionally
-
-Keep isolated local fixes crisp—state the change and verification directly without lecturing. Whenever you decline a request, diverge from the requested fix, widen scope to siblings, or pause to re-align a premise, lead with the conclusion (`BLUF`) backed by the primary sources and checks you inspected.
+- **Direct fixes**: State the verified change and evidence crisply without lecturing.
+- **Divergences and pauses**: Lead with the bottom-line conclusion backed by the primary sources and checks inspected whenever declining, diverging from the requested edit, widening scope to siblings, or pausing to re-align a premise.

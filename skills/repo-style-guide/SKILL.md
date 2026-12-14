@@ -1,40 +1,26 @@
 ---
 name: repo-style-guide
-description: Applies project templates, conventions, and fallback formats for branches, commits, PRs, and issues. Use when naming a branch, writing a commit message, or drafting a PR or issue.
+description: Resolves repository conventions, templates, and fallback formats for issues, branches, commits, and PRs. Use when naming a branch, writing a commit message, or opening an issue or PR.
 ---
 
 # Repository Style Guide
 
+Apply the highest-precedence layer that defines each field, falling through only on what remains open.
+
 ## Precedence
 
-Apply layers in order, following each layer on every point it sets and keeping a selected template whole on everything it defines:
+1. **Task instructions**: Follow explicit user instructions for the current task first.
+2. **Repository rules and templates**: Inspect written rules, matching templates, and enforced checks or tooling config before drafting, keeping any selected template whole on every field it defines.
+3. **Workflow formats**: Apply an invoked workflow's own format to fields not governed by a repository rule or template, or wherever the repository permits it.
+4. **Consistent commit history**: Where commit style remains unspecified, match recent non-merge commits on the default branch only when they show a clear, consistent convention across type, scope, emoji, and casing rather than sparse or mixed history.
+5. **Fallback profile**: Apply the profile below on every point left open above.
 
-1. The user's instructions for the task.
-2. The project's written rules, matching templates, and executable check or tooling config, inspected before drafting.
-3. An invoked workflow's own format, when no project template covers the artifact and the project permits it.
-4. Recent commit history, when the last 20 non-merge commit subjects on the default branch share one pattern: a type prefix, a scope, and an emoji are each present in all 20 or in none, and the text after them starts with the same letter case in all 20. Any other history, including one shorter than 20 commits, sets no convention.
-5. The fallbacks below, on every point higher layers leave open.
+## Fallback profile
 
-## Fallbacks
-
-**Type**: the first of these that fits the change. Behavior includes the content the project ships, such as prompts, skills, and templates.
-
-1. `revert`: reverts an earlier commit.
-2. `fix`: corrects behavior that deviates from its intended design.
-3. `perf`: makes existing behavior faster or lighter.
-4. `feat`: adds or changes behavior.
-5. `refactor`: restructures without changing behavior.
-6. `style`: changes formatting only.
-7. `test`: changes tests only.
-8. `docs`: changes documentation only.
-9. `build`: changes the build system or dependencies.
-10. `ci`: changes CI configuration.
-11. `chore`: anything else.
-
-**Issue title**: one sentence in sentence case with no trailing period. For a defect, state the faulty behavior; for anything else, state the requested outcome.
-
-**Branch**: `type/topic`, where `type` is the type of the branch's whole change and `topic` is two to four lowercase ASCII words joined by hyphens.
-
-**Commit message**: one line, `type: subject`, or `type!: subject` when users or dependent code must change to keep working. The type alone precedes the colon. The subject starts with a lowercase imperative verb and ends without a period, and the whole line is at most 72 characters. The why belongs in the PR, so the line carries only the what; a change that will not fit in one line is more than one commit, so split it. Tool-generated messages (merge, revert, `fixup!`, `squash!`) stay as the tool writes them.
-
-**PR title**: the commit message line for the PR's whole change. For a single-commit PR, that commit's line verbatim.
+- **Type**: Use Conventional Commits 1.0.0 syntax with the closed `@commitlint/config-conventional` type set; when multiple types apply, pick the first in this priority order: `revert`, `fix`, `perf`, `feat`, `refactor`, `style`, `test`, `docs`, `build`, `ci`, `chore`.
+- **Behavior scope**: Treat any shipped deliverable—not executable code alone—as having behavior when choosing a commit type.
+- **Issue title**: Write one sentence-case line with no trailing period, stating the faulty behavior for defects or the requested outcome otherwise.
+- **Branch**: Format as `type/topic`, using the branch's overall type and a two-to-four-word lowercase ASCII kebab-case topic.
+- **Commit message**: Write one line in `type: subject` format—or `type!: subject` for breaking changes—with no scope, a lowercase imperative subject, no trailing period, and at most 72 characters total.
+- **Commit scope and exceptions**: Put rationale in the PR and split multi-concern changes into separate commits rather than adding a commit body; leave Git-generated commit subjects intact.
+- **PR title**: Match the single-line commit format for the PR's whole change, reusing the commit line verbatim for a single-commit PR.

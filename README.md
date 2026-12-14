@@ -2,42 +2,50 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-A small collection of [Agent Skills](https://agentskills.io) for coding agents. Choose the skills that fit your work and install them individually or together.
+A focused collection of orthogonal [Agent Skills](https://agentskills.io) for coding agents. Install the whole set or pick individual skills by name.
 
 ## Install
 
-Requires Node.js 22.20 or newer. Install with the [Vercel Labs `skills` CLI](https://github.com/vercel-labs/skills):
+Install with the [Vercel Labs `skills` CLI](https://github.com/vercel-labs/skills):
 
 ```bash
 npx skills add mcdp-adk/skills
 ```
 
-Follow the prompts to choose your skills, or specify one with `--skill`:
+List available skills or install a single skill:
 
 ```bash
-npx skills add mcdp-adk/skills --skill repo-style-guide
+npx skills add mcdp-adk/skills --list
+npx skills add mcdp-adk/skills --skill doc-craft
 ```
 
-Active skills live in `skills/`; archived skills are retained in `deprecated/` with `metadata.internal: true`.
+## Skills
 
-## Available skills
+### Model-invoked
 
-| Skill | What it does |
+The model can invoke these skills when relevant; you can also invoke any of them by name.
+
+| Skill | Purpose | Notes |
+| --- | --- | --- |
+| [`chinese-typography`](skills/chinese-typography/SKILL.md) | Unifies visible Chinese and mixed-script typography, punctuation, and CommonMark emphasis rendering. | Written in Chinese |
+| [`doc-craft`](skills/doc-craft/SKILL.md) | Shapes the content, structure, and phrasing of durable human- or agent-facing documents. | — |
+| [`everything-cli`](skills/everything-cli/SKILL.md) | Locates Windows files and directories through Everything's filename and path index via `es.exe`. | Windows only; requires running Everything app and `es.exe` |
+| [`pr-ready`](skills/pr-ready/SKILL.md) | Verifies live-head checks, settles pull request review threads by verified outcome, and surfaces any remaining merge blockers. | — |
+| [`repo-style-guide`](skills/repo-style-guide/SKILL.md) | Resolves repository conventions, templates, and fallback formats for issues, branches, commits, and PRs. | — |
+| [`signal-over-authority`](skills/signal-over-authority/SKILL.md) | Evaluates feedback and prescriptive change requests against primary sources to act on verified facts. | — |
+
+### User-invoked
+
+Declared with `disable-model-invocation: true` so they add zero always-on context load and run only when invoked explicitly.
+
+| Skill | Purpose |
 | --- | --- |
-| [`chinese-typography`](skills/chinese-typography/SKILL.md) | Standardizes spacing and punctuation when writing or editing Chinese and mixed Chinese-English text. |
-| [`design-md`](skills/design-md/SKILL.md) | Applies a project's DESIGN.md to UI work, and creates, updates, and validates it in Google's open DESIGN.md format. |
-| [`doc-craft`](skills/doc-craft/SKILL.md) | Shapes the content, structure, and phrasing of durable human- and agent-facing documents. |
-| [`everything-cli`](skills/everything-cli/SKILL.md) | Finds files, directories, and projects on Windows when their location is unknown. |
-| [`migrate-practices`](skills/migrate-practices/SKILL.md) | Rebuilds the working practices of reference repositories in a target repository. |
-| [`pr-handoff`](skills/pr-handoff/SKILL.md) | Manages pull request thread state, live-head verification, and owner handoff after review feedback is evaluated. |
-| [`repo-style-guide`](skills/repo-style-guide/SKILL.md) | Applies project templates, conventions, and fallback formats for branches, commits, pull requests, and issues. |
-| [`signal-over-authority`](skills/signal-over-authority/SKILL.md) | Evaluates feedback, critique, and prescriptive requests as unverified signals to determine the right response from primary sources. |
-| [`take-it`](skills/take-it/SKILL.md) | Prepares, verifies, and reviews a change in isolation before presenting the finished candidate for final sign-off. |
+| [`adopt-practices`](skills/adopt-practices/SKILL.md) | Rebuilds fitting working practices from reference repositories around a target repository's actual surfaces and enforcement boundaries. |
+| [`take-it`](skills/take-it/SKILL.md) | Advances an agreed task autonomously in isolation up to the next point requiring a human decision or approval. |
 
-Additional requirements:
+## Repository layout
 
-- **design-md**: Validation runs `@google/design.md` through npx.
-- **everything-cli**: Install Everything and ES (`es.exe`), and keep Everything running.
+Active skills live in `skills/`; archived skills remain in `deprecated/` with `metadata.internal: true`.
 
 ## License
 

@@ -2,6 +2,8 @@
 name: design-md
 description: Applies, creates, updates, and validates a project's DESIGN.md in Google's open DESIGN.md format. Use when changing the UI of a project that has a DESIGN.md, or when writing, editing, or checking a DESIGN.md or recording a project's visual design system.
 compatibility: Validation requires Node.js to run `@google/design.md` through npx.
+metadata:
+  internal: true
 ---
 
 # DESIGN.md
