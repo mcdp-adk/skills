@@ -19,7 +19,7 @@ Drive an agreed direction as far as reversible work and primary sources allow, s
 
 - **Prove the outcome works**: Gather direct evidence that the result satisfies the user's real intent as actually used—running applicable checks as a floor, never mistaking green checks for completion.
 - **Audit in a fresh context**: Hand the staged candidate and its raw primary inputs to a fresh-context reviewer to challenge both premise and execution.
-- **Keep review advisory**: Fix defects established by primary evidence and re-review only after structural or contract changes; clarify or set aside non-defects instead of looping for zero comments.
+- **Keep review advisory**: Treat adversarial review as non-convergent and advisory; verify leads against primary sources, fix confirmed material defects with checks, run at most one targeted re-review when a fix opens unverified risk, and pause to redesign if core defects persist.
 
 ## Hand back for effortless decision
 
