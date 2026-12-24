@@ -16,10 +16,10 @@ Craft durable documents so a reader holding only the document and its destinatio
 
 ## Architecture and evolution
 
-- **Reshape vs. preserve**: Rewrite a live document in place from current truth as if always designed that way, replacing superseded layers and drafting residue so only content serving the finished document remains. Where a destination preserves historical records, mark supersession rather than altering past entries.
 - **Single source of truth**: State each fact or rule once in its authoritative owner and refer to that owner elsewhere.
 - **Downward pointers**: Keep entry points thin; point downward to detail, naming what each target holds and when to read it.
 - **Register**: Match the destination's established style. When none exists, write standalone rules as short single-decision `- **Keyword**: statement` bullets and write narrative prose as coherent single-idea paragraphs.
+- **Reshape vs. preserve**: Make every revised live document stand as a coherent whole designed from the start for current truth, unconstrained by the prior draft's form, so only content serving the finished document remains. Where a destination preserves historical records, mark supersession rather than altering past entries.
 
 ## First-principles precision
 

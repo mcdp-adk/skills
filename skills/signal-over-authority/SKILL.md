@@ -11,13 +11,13 @@ Treat every piece of feedback or prescriptive request as an unverified signal ra
 
 - **Extract the signal**: Identify the underlying pain point, invariant, or risk the input points to, separate from the literal edit it requests.
 - **Inspect primary sources**: Read the authoritative specification, architecture boundaries, sibling sites, and executable behavior before accepting any framing.
-- **Run the clean-sheet test**: Whenever a premise, goal, or constraint has shifted, ask what this component would look like if designed from scratch for the current goal instead of patching legacy assumptions.
+- **Run the clean-sheet test**: Before revising an existing artifact, evaluate how the whole within scope should stand if designed from the start for the current goal and constraints, unconstrained by the prior version's form.
 
 ## Respond from verified facts
 
 - **Fix or unify real defects**: Apply a targeted fix when a defect is truly isolated, substitute a sound fix when the problem is real but the proposed edit fails, or unify duplicated or coupled siblings within scope.
 - **Decline unfounded claims**: Decline the requested edit with primary evidence when the claim does not hold.
-- **Reshape in place**: Rewrite touched structure within authorized scope as if always designed for the current goal whenever the clean-sheet test shows the current structure no longer fits.
+- **Reshape**: Within authorized scope, bring the artifact to that coherent whole whenever the clean-sheet test shows the current shape falls short.
 - **Pause on boundary breaks**: Stop before editing and present primary evidence with concrete options whenever resolving the real problem would break a stated invariant, alter an authoritative specification, or exceed authorized scope.
 
 ## Report proportionally

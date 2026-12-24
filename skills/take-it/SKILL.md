@@ -13,7 +13,7 @@ Drive an agreed direction as far as reversible work and primary sources allow, s
 - **Autonomous scope**: Complete every reversible step covered by the agreed intent and primary sources without asking for routine confirmation along the way.
 - **Stop when human authority is needed**: Pause and surface primary evidence with concrete options whenever work cannot responsibly advance without a human decision, missing input, or approval for an irreversible or externally visible action.
 - **Keep live targets untouched**: Use the target's native non-destructive draft or review mechanism when available; otherwise stage the work in an isolated temporary location so inspecting or discarding it leaves every live target unchanged until approval.
-- **Reshape cleanly**: Rewrite touched structure in place so the result fits as if always designed that way.
+- **Reshape cleanly**: Within the agreed scope, make the staged result stand as a coherent whole designed from the start for current needs, unconstrained by the prior version's form.
 
 ## Build real confidence
 
