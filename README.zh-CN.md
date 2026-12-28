@@ -41,6 +41,7 @@ npx skills add mcdp-adk/skills --skill doc-craft
 | 技能 | 用途 |
 | --- | --- |
 | [`adopt-practices`](skills/adopt-practices/SKILL.md) | 结合参考仓库的演进历史与目标仓库的真实载体，按恰当的约束边界重建适配的工作实践。 |
+| [`anchor-review`](skills/anchor-review/SKILL.md) | 将关键要求与独立上下文审查规则写入主要工作文件，或直接对当前工作执行该审查。在多会话任务需要确保严格要求在上下文压缩后仍然有效，或需要独立核查产出时使用。 |
 | [`take-it`](skills/take-it/SKILL.md) | 在不改动活目标的前提下自主推进已对齐任务，直至遇到需要人类决策或审批的边界。 |
 
 ## 目录结构

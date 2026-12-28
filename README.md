@@ -41,6 +41,7 @@ Declared with `disable-model-invocation: true` so they add zero always-on contex
 | Skill | Purpose |
 | --- | --- |
 | [`adopt-practices`](skills/adopt-practices/SKILL.md) | Rebuilds fitting working practices from reference repositories around a target repository's actual surfaces and enforcement boundaries. |
+| [`anchor-review`](skills/anchor-review/SKILL.md) | Records key requirements and a fresh-context review gate in the main working file, or runs that review directly on current work. Use when a multi-session task has strict requirements that must survive compaction or needs an independent check. |
 | [`take-it`](skills/take-it/SKILL.md) | Advances an agreed task autonomously in isolation up to the next point requiring a human decision or approval. |
 
 ## Repository layout
